@@ -137,9 +137,3 @@ RANKER_VOCAB_PATH=training/artifacts/gru_ranker_vocab.json
 
 如果模型文件不存在，系统会自动回退到规则排序。
 
-## 后续很适合你继续学的大模型方向
-
-- 用 LLM 做意图解析、吐槽解释和长期记忆总结，让小神经网络负责真正排序
-- 把 `MealHistory` + `RecommendationLog` 扩展成 pairwise ranking 样本
-- 给“毒舌室友”做成可学习的人设风格库
-- 加入“连续三天都吃太油时，开始阴阳怪气地提醒你”这种搞笑记忆机制
