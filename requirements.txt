@@ -1,0 +1,7 @@
+streamlit
+sqlalchemy
+pymysql
+pydantic
+pydantic-settings
+torch
+sentence-transformers

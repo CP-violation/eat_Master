@@ -1,0 +1,218 @@
+﻿[
+  {
+    "scenario_id": "comfort_overtime_hot",
+    "user_text": "加班到现在，想吃热乎一点，别太贵，最好能治愈我这颗打工心",
+    "intent": {
+      "meal_time": "dinner",
+      "budget_max": 22,
+      "prefer_tags": ["热食", "治愈", "方便"],
+      "avoid_tags": ["冷食"],
+      "emotion": "overtime",
+      "comment": "疲惫加班，需要热乎安慰"
+    },
+    "recent_categories": ["米饭类", "面类", "米饭类"],
+    "candidates": [
+      {
+        "food_id": 9001,
+        "food_name": "砂锅米线",
+        "category": "粉面类",
+        "meal_type": "dinner",
+        "price": 17,
+        "is_hot_food": 1,
+        "spicy_level": 0,
+        "healthy_level": 2,
+        "style_tags_json": "[\"热食\", \"汤类\", \"高满足感\", \"治愈\"]",
+        "description": "晚上想吃热乎一点的时候很讨喜，尤其适合疲惫状态。",
+        "label": 1
+      },
+      {
+        "food_id": 9002,
+        "food_name": "寿司拼盘",
+        "category": "轻食类",
+        "meal_type": "dinner",
+        "price": 26,
+        "is_hot_food": 0,
+        "spicy_level": 0,
+        "healthy_level": 3,
+        "style_tags_json": "[\"冷食\", \"轻食\", \"精致\"]",
+        "description": "看起来体面，但加班深夜会显得有点冷静过头。",
+        "label": 0
+      },
+      {
+        "food_id": 9003,
+        "food_name": "扬州炒饭",
+        "category": "炒饭类",
+        "meal_type": "dinner",
+        "price": 16,
+        "is_hot_food": 1,
+        "spicy_level": 0,
+        "healthy_level": 1,
+        "style_tags_json": "[\"热食\", \"高满足感\", \"方便\"]",
+        "description": "碳水朴实有效，但治愈感略少。",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "scenario_id": "reward_budget_loose",
+    "user_text": "今天想奖励自己，但别超过三十，最好别太清汤寡水",
+    "intent": {
+      "meal_time": "dinner",
+      "budget_max": 30,
+      "prefer_tags": ["高满足感", "奖励感", "热食"],
+      "avoid_tags": ["清淡"],
+      "emotion": "reward",
+      "comment": "想要一顿有奖励感的晚餐"
+    },
+    "recent_categories": ["轻食类", "米饭类"],
+    "candidates": [
+      {
+        "food_id": 9011,
+        "food_name": "烤鸭饭",
+        "category": "米饭类",
+        "meal_type": "dinner",
+        "price": 25,
+        "is_hot_food": 1,
+        "spicy_level": 0,
+        "healthy_level": 1,
+        "style_tags_json": "[\"热食\", \"高满足感\", \"奖励感\"]",
+        "description": "适合想奖励自己一下，但预算也开始抬头的那种夜晚。",
+        "label": 1
+      },
+      {
+        "food_id": 9012,
+        "food_name": "鸡胸肉轻食沙拉",
+        "category": "轻食类",
+        "meal_type": "lunch",
+        "price": 22,
+        "is_hot_food": 0,
+        "spicy_level": 0,
+        "healthy_level": 5,
+        "style_tags_json": "[\"冷食\", \"轻食\", \"健康\", \"清淡\"]",
+        "description": "适合控制摄入，但奖励感比较克制。",
+        "label": 0
+      },
+      {
+        "food_id": 9013,
+        "food_name": "麻辣香锅",
+        "category": "麻辣类",
+        "meal_type": "dinner",
+        "price": 28,
+        "is_hot_food": 1,
+        "spicy_level": 5,
+        "healthy_level": 1,
+        "style_tags_json": "[\"热食\", \"辣\", \"高满足感\", \"奖励感\"]",
+        "description": "非常有奖励感，但刺激度也很有存在感。",
+        "label": 1
+      }
+    ]
+  },
+  {
+    "scenario_id": "healthy_light_lunch",
+    "user_text": "中午想吃清淡健康一点，下午还要开会，不要太撑",
+    "intent": {
+      "meal_time": "lunch",
+      "budget_max": 25,
+      "prefer_tags": ["清淡", "健康", "轻食"],
+      "avoid_tags": ["高满足感", "辣"],
+      "emotion": "healthy",
+      "comment": "需要轻负担午餐"
+    },
+    "recent_categories": ["麻辣类", "米饭类", "炒饭类"],
+    "candidates": [
+      {
+        "food_id": 9021,
+        "food_name": "鸡胸肉轻食沙拉",
+        "category": "轻食类",
+        "meal_type": "lunch",
+        "price": 22,
+        "is_hot_food": 0,
+        "spicy_level": 0,
+        "healthy_level": 5,
+        "style_tags_json": "[\"冷食\", \"轻食\", \"健康\", \"清淡\"]",
+        "description": "清爽轻负担，适合开会前不想昏沉。",
+        "label": 1
+      },
+      {
+        "food_id": 9022,
+        "food_name": "黄焖鸡米饭",
+        "category": "米饭类",
+        "meal_type": "lunch",
+        "price": 18,
+        "is_hot_food": 1,
+        "spicy_level": 1,
+        "healthy_level": 2,
+        "style_tags_json": "[\"热食\", \"高满足感\", \"中式\"]",
+        "description": "稳，但容易吃得太满足。",
+        "label": 0
+      },
+      {
+        "food_id": 9023,
+        "food_name": "水饺",
+        "category": "面点类",
+        "meal_type": "lunch",
+        "price": 14,
+        "is_hot_food": 1,
+        "spicy_level": 0,
+        "healthy_level": 2,
+        "style_tags_json": "[\"热食\", \"面点\", \"清淡\"]",
+        "description": "温和稳妥，但健康属性一般。",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "scenario_id": "late_lazy_budget",
+    "user_text": "夜里饿了但懒得折腾，预算十几块，别给我太刺激的",
+    "intent": {
+      "meal_time": "night",
+      "budget_max": 16,
+      "prefer_tags": ["热食", "方便", "清淡"],
+      "avoid_tags": ["辣", "麻辣类"],
+      "emotion": "lazy",
+      "comment": "深夜低预算懒人需求"
+    },
+    "recent_categories": ["夜宵类", "麻辣类"],
+    "candidates": [
+      {
+        "food_id": 9031,
+        "food_name": "小馄饨",
+        "category": "夜宵类",
+        "meal_type": "night",
+        "price": 13,
+        "is_hot_food": 1,
+        "spicy_level": 0,
+        "healthy_level": 2,
+        "style_tags_json": "[\"热食\", \"清淡\", \"治愈\"]",
+        "description": "夜里热乎又不太撑，适合收尾。",
+        "label": 1
+      },
+      {
+        "food_id": 9032,
+        "food_name": "泡面加蛋",
+        "category": "夜宵类",
+        "meal_type": "night",
+        "price": 9,
+        "is_hot_food": 1,
+        "spicy_level": 1,
+        "healthy_level": 0,
+        "style_tags_json": "[\"热食\", \"方便\", \"高满足感\"]",
+        "description": "很懂懒，但不够清淡。",
+        "label": 1
+      },
+      {
+        "food_id": 9033,
+        "food_name": "烧烤",
+        "category": "夜宵类",
+        "meal_type": "night",
+        "price": 32,
+        "is_hot_food": 1,
+        "spicy_level": 3,
+        "healthy_level": 0,
+        "style_tags_json": "[\"热食\", \"高满足感\", \"放纵\"]",
+        "description": "快乐很快，预算和刺激也很快。",
+        "label": 0
+      }
+    ]
+  }
+]
